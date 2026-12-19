@@ -1,0 +1,16 @@
+.zig-cache/
+zig-out/
+build/
+dist/
+out/
+public/
+.framefolio/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/

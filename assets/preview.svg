@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+  <rect width="960" height="420" rx="14" fill="#0b0e14"/>
+  <!-- Topbar -->
+  <rect x="0" y="0" width="960" height="48" rx="14" fill="#111622"/>
+  <rect x="0" y="34" width="960" height="14" fill="#111622"/>
+  <line x1="0" y1="48" x2="960" y2="48" stroke="#252f44"/>
+  <circle cx="28" cy="24" r="6" fill="#38bdf8"/>
+  <text x="44" y="29" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">framefolio</text>
+  <rect x="640" y="11" width="110" height="26" rx="13" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.35)"/>
+  <circle cx="655" cy="24" r="4" fill="#34d399"/>
+  <text x="665" y="28" fill="#34d399" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="600">Live · Watching</text>
+  <rect x="762" y="11" width="140" height="26" rx="7" fill="#171e2e" stroke="#252f44"/>
+  <text x="774" y="28" fill="#8b9bb4" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Search docs (/)...</text>
+  <rect x="912" y="11" width="28" height="26" rx="7" fill="#171e2e" stroke="#252f44"/>
+  <text x="923" y="28" fill="#e6edf7" font-family="ui-monospace, monospace" font-size="12">?</text>
+  <!-- Sidebar -->
+  <line x1="190" y1="48" x2="190" y2="420" stroke="#252f44"/>
+  <text x="20" y="80" fill="#8b9bb4" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="1">DOCUMENTATION</text>
+  <rect x="14" y="92" width="162" height="28" rx="6" fill="rgba(56,189,248,0.14)"/>
+  <text x="24" y="110" fill="#38bdf8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Getting Started</text>
+  <text x="24" y="140" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">IPv4 Packet Dissection</text>
+  <text x="24" y="168" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">ELF64 Header Layout</text>
+  <!-- Main Content -->
+  <text x="220" y="88" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24" font-weight="700">IPv4 Header &amp; Frame Layout</text>
+  <text x="220" y="110" fill="#8b9bb4" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Color-coded struct alignment, padding detection, and interactive hex inspection.</text>
+  <!-- Struct Widget -->
+  <rect x="220" y="130" width="700" height="106" rx="10" fill="#111622" stroke="#252f44"/>
+  <rect x="220" y="130" width="700" height="32" rx="10" fill="#171e2e"/>
+  <rect x="220" y="150" width="700" height="12" fill="#171e2e"/>
+  <rect x="234" y="138" width="52" height="16" rx="4" fill="rgba(167,139,250,0.2)"/>
+  <text x="242" y="150" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="10" font-weight="700">STRUCT</text>
+  <text x="296" y="150" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">FrameHeader</text>
+  <text x="740" y="150" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="11">16 bytes · align 4 · 1B padding</text>
+  <!-- Byte cells -->
+  <rect x="234" y="176" width="140" height="46" rx="6" fill="#171e2e" stroke="#252f44"/>
+  <rect x="234" y="176" width="140" height="3" fill="#3b82f6"/>
+  <text x="244" y="196" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">magic [4B]</text>
+  <text x="244" y="212" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="10">+0</text>
+  <rect x="380" y="176" width="78" height="46" rx="6" fill="#171e2e" stroke="#252f44"/>
+  <rect x="380" y="176" width="78" height="3" fill="#8b5cf6"/>
+  <text x="390" y="196" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">version</text>
+  <text x="390" y="212" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="10">+4</text>
+  <rect x="464" y="176" width="60" height="46" rx="6" fill="rgba(251,191,36,0.08)" stroke="#fbbf24" stroke-dasharray="4 3"/>
+  <text x="476" y="203" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10">pad (1B)</text>
+  <rect x="530" y="176" width="104" height="46" rx="6" fill="#171e2e" stroke="#252f44"/>
+  <rect x="530" y="176" width="104" height="3" fill="#10b981"/>
+  <text x="540" y="196" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">flags (u16)</text>
+  <text x="540" y="212" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="10">+6</text>
+  <rect x="640" y="176" width="130" height="46" rx="6" fill="#171e2e" stroke="#252f44"/>
+  <rect x="640" y="176" width="130" height="3" fill="#f59e0b"/>
+  <text x="650" y="196" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">length (u32)</text>
+  <text x="650" y="212" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="10">+8</text>
+  <rect x="776" y="176" width="130" height="46" rx="6" fill="#171e2e" stroke="#252f44"/>
+  <rect x="776" y="176" width="130" height="3" fill="#ec4899"/>
+  <text x="786" y="196" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">crc32 (u32)</text>
+  <text x="786" y="212" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="10">+12</text>
+  <!-- Hex Widget -->
+  <rect x="220" y="254" width="700" height="136" rx="10" fill="#111622" stroke="#252f44"/>
+  <rect x="220" y="254" width="700" height="32" rx="10" fill="#171e2e"/>
+  <rect x="220" y="274" width="700" height="12" fill="#171e2e"/>
+  <rect x="234" y="262" width="32" height="16" rx="4" fill="rgba(56,189,248,0.2)"/>
+  <text x="240" y="274" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10" font-weight="700">HEX</text>
+  <text x="276" y="274" fill="#e6edf7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">Interactive Hex Dump</text>
+  <text x="720" y="274" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="11">20 bytes · click any byte</text>
+  <text x="236" y="310" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="12">0x0000</text>
+  <text x="300" y="310" fill="#e6edf7" font-family="ui-monospace, monospace" font-size="12">45 00 00 3c 1c 46 40 00   40 06 b1 e6 ac 10 0a 63</text>
+  <rect x="298" y="297" width="20" height="18" rx="3" fill="#38bdf8"/>
+  <text x="301" y="310" fill="#041018" font-family="ui-monospace, monospace" font-size="12" font-weight="700">45</text>
+  <text x="700" y="310" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="12">| E..&lt;.F@.@......c |</text>
+  <text x="236" y="334" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="12">0x0010</text>
+  <text x="300" y="334" fill="#e6edf7" font-family="ui-monospace, monospace" font-size="12">ac 10 0a 0c</text>
+  <text x="700" y="334" fill="#8b9bb4" font-family="ui-monospace, monospace" font-size="12">| ....             |</text>
+  <rect x="220" y="356" width="700" height="34" rx="0" fill="#171e2e"/>
+  <text x="236" y="378" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11">offset 0x0000 (0) · u8=69 · 0x45 · 0b01000101 · u16le=69 · u16be=17664 · u32be=0x4500003c</text>
+</svg>

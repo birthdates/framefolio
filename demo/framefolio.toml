@@ -1,0 +1,17 @@
+title = "Framefolio Demo Docs"
+description = "Interactive binary format, network packet, and memory layout documentation"
+base_url = "/"
+theme = "midnight"
+docs_dir = "docs"
+out_dir = "public"
+port = 4173
+
+[[plugins]]
+name = "banner"
+event = "pre_build"
+command = "sh plugins/banner.sh"
+
+[[plugins]]
+name = "wordcount"
+event = "post_build"
+command = "sh plugins/wordcount.sh"
